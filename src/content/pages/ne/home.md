@@ -5,7 +5,7 @@ locale: ne
 heroEyebrow: एनएमसीएनमा स्वागत छ
 heroTitle: नेपाली स्वदेशी र गैरनाफामूलक सामाजिक संस्था
 heroSubtitle: 'नपुगेकाहरूसम्म पुग्न सन्तहरूलाई तालिम र सुसज्जित गर्दै — शिक्षा, सशक्तीकरण र आशाद्वारा नेपालभरका समुदायहरूलाई रूपान्तरण गर्दै।'
-heroImage: 'https://placehold.co/640x440/046bd2/ffffff/png?text=NMCN+Nepal'
+heroImage: /images/NMCN_Brochure.pdf-(Facebook-Cover).png
 ---
 
 नेशनल मिसन कमिसन नेपाल (एनएमसीएन) एक नेपाली स्वदेशी, गैरनाफामूलक सामाजिक संस्था हो।
