@@ -10,3 +10,4 @@ author: NMCN Team
 draft: false
 ---
 
+![](</images/Godawari December, 2026/godawari.jpeg>)![](/images/Godawari%20December,%202026/Godawari5.jpeg)![](/images/Godawari%20December,%202026/godawari1.jpeg)![](/images/Godawari%20December,%202026/Godawari2.jpeg)![](/images/Godawari%20December,%202026/Godawari3.jpeg)
